@@ -1,0 +1,157 @@
+/* =========================
+   3D WAX-SEAL ENVELOPE
+========================= */
+
+.envelope-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope {
+  position: relative;
+  width: 340px;
+  height: 224px;
+  cursor: pointer;
+  perspective: 1200px;
+  transition: transform 0.5s var(--ease-smooth), filter 0.5s ease;
+  filter: drop-shadow(0 24px 40px rgba(32, 10, 20, 0.42));
+}
+
+.envelope:hover {
+  transform: translateY(-6px) scale(1.03);
+  filter: drop-shadow(0 30px 48px rgba(32, 10, 20, 0.5));
+}
+
+/* Envelope Body (Inside Back) */
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #fceee7 0%, #f1d4cb 100%);
+  border-radius: 10px 10px 18px 18px;
+  border: 1px solid rgba(212, 163, 115, 0.45);
+  z-index: 1;
+}
+
+/* Left & Right Folded Flaps */
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom right, transparent 49.5%, rgba(201, 134, 146, 0.25) 50%, #f4dce0 50.5%),
+    linear-gradient(to bottom left, transparent 49.5%, rgba(201, 134, 146, 0.25) 50%, #efd2d7 50.5%);
+  clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+  border-radius: 0 0 18px 18px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Hidden Letter Sheet Inside */
+.envelope-letter {
+  position: absolute;
+  width: 88%;
+  height: 86%;
+  background: linear-gradient(180deg, #fffdf9 0%, #fff2eb 100%);
+  left: 6%;
+  top: 7%;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 163, 115, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+  transition: transform 1s var(--ease-smooth), box-shadow 1s ease;
+  box-shadow: 0 6px 18px rgba(47, 18, 30, 0.14);
+}
+
+.envelope-letter span {
+  font-size: 56px;
+  animation: pulse 2.2s ease-in-out infinite;
+}
+
+.envelope.open .envelope-letter {
+  transform: translateY(-135px);
+  z-index: 5;
+  box-shadow: 0 22px 44px rgba(47, 18, 30, 0.28);
+}
+
+/* Top Flap */
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #b84267 0%, #8f294a 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 56%);
+  transform-origin: top center;
+  transition: transform 0.9s var(--ease-smooth), z-index 0.4s;
+  z-index: 4;
+  border-radius: 10px 10px 0 0;
+  filter: drop-shadow(0 6px 10px rgba(47, 18, 30, 0.22));
+}
+
+/* Wax Seal Heart */
+.envelope-front::after {
+  content: "❤";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -44%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  color: #fff6ed;
+  background: radial-gradient(circle at 32% 30%, #f0ca8f 0%, #c98f4d 58%, #9a642c 100%);
+  box-shadow:
+    0 6px 14px rgba(32, 10, 20, 0.35),
+    inset 0 2px 4px rgba(255, 245, 224, 0.65);
+  border: 2px solid rgba(255, 241, 214, 0.6);
+  animation: sealGlow 2.4s ease-in-out infinite;
+}
+
+@keyframes sealGlow {
+  0%, 100% {
+    box-shadow:
+      0 6px 14px rgba(32, 10, 20, 0.35),
+      0 0 0 0 rgba(245, 226, 193, 0.45),
+      inset 0 2px 4px rgba(255, 245, 224, 0.65);
+  }
+  50% {
+    box-shadow:
+      0 6px 14px rgba(32, 10, 20, 0.35),
+      0 0 0 12px rgba(245, 226, 193, 0),
+      inset 0 2px 4px rgba(255, 245, 224, 0.65);
+  }
+}
+
+.envelope.open .envelope-front {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+.envelope.open .envelope-front::after {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@media (max-width: 420px) {
+  .envelope {
+    width: 290px;
+    height: 192px;
+  }
+}

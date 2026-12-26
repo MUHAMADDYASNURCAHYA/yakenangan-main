@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Surprise Untuk Kamu ❤️</title>
+
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/surprise.css" />
+  </head>
+  <body>
+    <a class="nav-chip" href="quiz.html">← Kuis</a>
+    <canvas id="confetti"></canvas>
+
+    <div class="container">
+      <div id="giftStage" class="gift-stage" role="button" tabindex="0" aria-label="Buka kado kejutan">
+        <div id="giftBox" class="gift-box">🎁</div>
+        <div class="gift-label">Satu Kejutan Terakhir</div>
+        <div class="gift-sub">Klik kado untuk membuka ✨</div>
+      </div>
+
+      <div id="surpriseContent" class="hidden">
+        <div class="photo-halo">
+          <img src="../assets/img/foto1.jpeg" alt="Foto Kita" class="main-photo" />
+        </div>
+
+        <h1>Aku Sayang Kamu ❤️</h1>
+        <div class="divider-gold dark"><span>♥</span></div>
+
+        <p>Terima kasih sudah menjadi bagian terindah dalam hidupku.</p>
+
+        <p>
+          Semoga kita selalu bersama, saling mendukung, dan menciptakan lebih
+          banyak kenangan indah untuk selamanya.
+        </p>
+
+        <div class="surprise-actions">
+          <button class="btn-primary" onclick="window.print()">Simpan Kenangan 💌</button>
+          <button class="btn-secondary" onclick="window.location.href='../index.html'">Ulangi Dari Awal</button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="journey-dots" aria-label="Navigasi halaman">
+      <a href="../index.html" title="Pembuka"></a>
+      <a href="gallery.html" title="Galeri"></a>
+      <a href="countdown.html" title="Sudah Bersama"></a>
+      <a href="timeline.html" title="Perjalanan Kita"></a>
+      <a href="reasons.html" title="Alasan"></a>
+      <a href="quiz.html" title="Kuis"></a>
+      <a href="surprise.html" class="active" title="Surprise"></a>
+    </nav>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/confetti.js"></script>
+  </body>
+</html>

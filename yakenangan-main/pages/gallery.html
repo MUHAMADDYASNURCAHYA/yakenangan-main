@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Galeri Kenangan ❤️</title>
+
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/gallery.css" />
+  </head>
+  <body>
+    <a class="nav-chip" href="../index.html">← Surat</a>
+
+    <div class="container">
+      <span class="eyebrow">Album Cerita Kita</span>
+      <h1>Kenangan Kita ❤️</h1>
+      <div class="divider-gold"><span>♥</span></div>
+
+      <div class="gallery-card">
+        <div class="photo-frame">
+          <img
+            id="galleryImage"
+            src="../assets/img/foto1.jpeg"
+            alt="Foto Kenangan"
+          />
+          <div class="photo-counter" id="photoCounter">1 / 4</div>
+        </div>
+
+        <p id="caption">Pertemuan kita yang indah</p>
+        <div class="slide-dots" id="slideDots"></div>
+        <div class="thumb-strip" id="thumbStrip" aria-label="Pilih foto kenangan"></div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-secondary" onclick="prevImage()">← Sebelumnya</button>
+        <button class="btn-secondary" onclick="nextImage()">Selanjutnya →</button>
+      </div>
+
+      <div class="next-wrap">
+        <button
+          class="btn-primary"
+          onclick="window.location.href = 'countdown.html'"
+        >
+          Lanjut ❤️
+        </button>
+      </div>
+    </div>
+
+    <nav class="journey-dots" aria-label="Navigasi halaman">
+      <a href="../index.html" title="Pembuka"></a>
+      <a href="gallery.html" class="active" title="Galeri"></a>
+      <a href="countdown.html" title="Sudah Bersama"></a>
+      <a href="timeline.html" title="Perjalanan Kita"></a>
+      <a href="reasons.html" title="Alasan"></a>
+      <a href="quiz.html" title="Kuis"></a>
+      <a href="surprise.html" title="Surprise"></a>
+    </nav>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/gallery.js"></script>
+  </body>
+</html>

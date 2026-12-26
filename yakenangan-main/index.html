@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kado Untuk Kamu Nurhalima Selviyana ❤️</title>
+
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/envelope.css" />
+  <link rel="stylesheet" href="css/animation.css" />
+</head>
+
+<body>
+  <!-- Musik -->
+  <audio id="bgMusic" loop>
+    <source src="assets/music/lagu.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Hati Jatuh -->
+  <div id="heart-container"></div>
+
+  <!-- Opening -->
+  <section id="welcome">
+    <div class="welcome-box">
+      <div class="welcome-badge">✦ Sebuah Hadiah Kecil ✦</div>
+
+      <h1>Untuk Kamu</h1>
+      <div class="script-name">Nurhalima Selviyana ❤️</div>
+
+      <div class="divider-gold"><span>♥</span></div>
+
+      <p>Ada sesuatu yang spesial dan penuh kenangan yang ingin aku berikan khusus untukmu...</p>
+
+      <button id="openBtn" class="btn-primary">Buka Kado 🎁</button>
+    </div>
+  </section>
+
+  <!-- Amplop -->
+  <section id="envelopePage">
+    <div class="envelope-container">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka amplop surat">
+        <div class="envelope-front"></div>
+        <div class="envelope-letter">
+          <span>💌</span>
+        </div>
+      </div>
+
+      <h3 class="hint-title">Ada Surat Untukmu</h3>
+      <p>Klik segel amplopnya untuk membuka ❤️</p>
+    </div>
+  </section>
+
+  <!-- Surat -->
+  <section id="letterPage">
+    <div class="letter-card">
+      <h2>Untuk Sayangku</h2>
+      <div class="divider-gold dark"><span>♥</span></div>
+
+      <div id="typingText"></div>
+
+      <div class="memory-preview" aria-label="Pratinjau foto kenangan">
+        <a href="pages/gallery.html?foto=0" class="mini-polaroid" title="Lihat foto 1">
+          <img src="assets/img/foto1.jpeg" alt="Kenangan 1" />
+        </a>
+        <a href="pages/gallery.html?foto=1" class="mini-polaroid" title="Lihat foto 2">
+          <img src="assets/img/foto2.jpeg" alt="Kenangan 2" />
+        </a>
+        <a href="pages/gallery.html?foto=2" class="mini-polaroid" title="Lihat foto 3">
+          <img src="assets/img/foto3.jpeg" alt="Kenangan 3" />
+        </a>
+        <a href="pages/gallery.html?foto=3" class="mini-polaroid" title="Lihat foto 4">
+          <img src="assets/img/foto4.jpeg" alt="Kenangan 4" />
+        </a>
+      </div>
+
+      <button id="nextGallery" class="btn-primary">Lihat Kenangan Kita 📸</button>
+    </div>
+  </section>
+
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/envelope.js"></script>
+</body>
+
+</html>

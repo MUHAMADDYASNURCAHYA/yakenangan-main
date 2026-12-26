@@ -1,0 +1,107 @@
+/* =========================
+   REASONS — LOVE QUOTE CARD
+========================= */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 86px 20px 76px;
+}
+
+.container {
+  width: 100%;
+  max-width: 660px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-family: var(--font-serif);
+  color: var(--text-light);
+  font-size: clamp(2rem, 4.8vw, 2.7rem);
+  font-weight: 700;
+  text-shadow: 0 6px 24px rgba(32, 10, 20, 0.35);
+}
+
+.reason-badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(245, 226, 193, 0.38);
+  background: rgba(59, 23, 37, 0.35);
+  color: var(--accent-gold-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.reason-card {
+  background: linear-gradient(180deg, #fffdf9 0%, #fff2ec 100%);
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 28px;
+  padding: 46px 40px;
+  border: 1px solid rgba(230, 194, 139, 0.58);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+.reason-card::before {
+  content: "“";
+  position: absolute;
+  top: -12px;
+  left: 22px;
+  font-family: var(--font-serif);
+  font-size: 7rem;
+  color: rgba(201, 76, 111, 0.12);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.reason-card::after {
+  content: "”";
+  position: absolute;
+  bottom: -44px;
+  right: 24px;
+  font-family: var(--font-serif);
+  font-size: 7rem;
+  color: rgba(201, 76, 111, 0.12);
+  line-height: 1;
+  pointer-events: none;
+}
+
+#reasonText {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  color: var(--accent-deep);
+  font-weight: 600;
+  line-height: 1.75;
+  transition: opacity 0.32s ease, transform 0.32s var(--ease-smooth);
+  position: relative;
+  z-index: 1;
+}
+
+#reasonText.changing {
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+}
+
+.actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.actions button {
+  min-width: 240px;
+}

@@ -1,0 +1,114 @@
+/* =========================
+   COUNTDOWN — LUXE GLASS TILES
+========================= */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 86px 20px 76px;
+}
+
+.container {
+  width: 100%;
+  max-width: 780px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-family: var(--font-serif);
+  color: var(--text-light);
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  font-weight: 700;
+  text-shadow: 0 6px 24px rgba(32, 10, 20, 0.35);
+}
+
+.since-pill {
+  display: inline-block;
+  margin-top: 6px;
+  margin-bottom: 30px;
+  padding: 7px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(245, 226, 193, 0.38);
+  background: rgba(59, 23, 37, 0.34);
+  backdrop-filter: blur(12px);
+  color: var(--accent-gold-soft);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.countdown-box {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.time {
+  background: linear-gradient(180deg, rgba(255, 252, 249, 0.96) 0%, rgba(255, 240, 236, 0.92) 100%);
+  padding: 30px 16px 24px;
+  border-radius: 24px;
+  border: 1px solid rgba(230, 194, 139, 0.55);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s var(--ease-smooth);
+}
+
+.time::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 20%;
+  right: 20%;
+  height: 3px;
+  border-radius: 0 0 99px 99px;
+  background: linear-gradient(90deg, transparent, #d4a373, #c94c6f, #d4a373, transparent);
+}
+
+.time:hover {
+  transform: translateY(-6px);
+}
+
+.time span {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  color: var(--accent-deep);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.time small {
+  display: block;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.message {
+  color: var(--text-light-soft);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  margin: 0 auto 30px;
+  max-width: 500px;
+  line-height: 1.7;
+  text-shadow: 0 2px 12px rgba(32, 10, 20, 0.28);
+}
+
+@media (max-width: 640px) {
+  .countdown-box {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .time {
+    padding: 24px 12px 20px;
+  }
+}
