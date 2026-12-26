@@ -78,7 +78,7 @@ Proyek ini menggunakan HTML, CSS, dan JavaScript murni tanpa perlu instalasi *de
    git clone https://github.com/MUHAMADDYASNURCAHYA/yakenangan-main.git
    ```
 2. **Buka proyek:**
-   - Buka langsung file `yakenangan-main/index.html` di browser, **atau**
+   - Buka langsung file `index.html` di browser, **atau**
    - Gunakan ekstensi **Live Server** di VS Code agar navigasi dan audio berjalan lebih mulus.
 
 > **Tips:** Klik tombol **Buka Kado** atau tombol **Musik** di pojok kanan atas untuk mulai memutar musik latar (browser modern memerlukan interaksi pengguna sebelum memutar audio otomatis).
@@ -89,15 +89,15 @@ Proyek ini menggunakan HTML, CSS, dan JavaScript murni tanpa perlu instalasi *de
 
 | Bagian | File yang Diedit |
 | --- | --- |
-| Nama & judul pembuka | `yakenangan-main/index.html` |
-| Isi surat cinta | `yakenangan-main/js/envelope.js` (variabel `message`) |
-| Foto & caption galeri | `yakenangan-main/assets/img/` dan `yakenangan-main/js/gallery.js` |
-| Lagu latar | Ganti file `yakenangan-main/assets/music/lagu.mp3` |
-| Tanggal mulai bersama | `yakenangan-main/js/countdown.js` (`relationshipDate`) & `pages/countdown.html` |
-| Momen perjalanan | `yakenangan-main/pages/timeline.html` |
-| Daftar alasan sayang | `yakenangan-main/js/reasons.js` (array `reasons`) |
-| Pertanyaan kuis | `yakenangan-main/js/quiz.js` (array `quizData`) |
-| Warna & font tema | `yakenangan-main/css/theme.css` (`:root` variables) |
+| Nama & judul pembuka | `index.html` |
+| Isi surat cinta | `js/envelope.js` (variabel `message`) |
+| Foto & caption galeri | `assets/img/` dan `js/gallery.js` |
+| Lagu latar | Ganti file `assets/music/lagu.mp3` |
+| Tanggal mulai bersama | `js/countdown.js` (`relationshipDate`) & `pages/countdown.html` |
+| Momen perjalanan | `pages/timeline.html` |
+| Daftar alasan sayang | `js/reasons.js` (array `reasons`) |
+| Pertanyaan kuis | `js/quiz.js` (array `quizData`) |
+| Warna & font tema | `css/theme.css` (`:root` variables) |
 
 ---
 
